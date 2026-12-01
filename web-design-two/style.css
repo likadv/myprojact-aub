@@ -1,0 +1,57 @@
+@keyframes colorChange {
+  0% {
+    color: #0bd1ef;
+  }
+  50% {
+    color: #ff00a2;
+  }
+  100% {
+    color: #0000ff;
+  }
+}
+
+@keyframes floatAnimation {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+
+h1 {
+  animation: colorChange 4s infinite;
+}
+
+p {
+  color: #555;
+  font-size: 18px;
+}
+
+.anime-img {
+  width: 800px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  animation: floatAnimation 3s ease-in-out infinite;
+  transition: 0.3s;
+}
+
+.anime-img:hover {
+  transform: scale(1.05);
+}
+
+.anime-img:active {
+  transform: scale(1.1) rotate(5deg);
+  filter: brightness(1.2);
+}
