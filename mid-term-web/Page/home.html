@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mid term project</title>
+     <link href="../node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+     <style>
+         body {
+             background: #f4f6f8;
+         }
+
+         .comfortable-navbar {
+             min-height: 68px;
+             border-radius: 0 0 12px 12px;
+             box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+         }
+
+         .comfortable-navbar .navbar-brand {
+             font-weight: 700;
+             letter-spacing: 0.2px;
+         }
+
+         .comfortable-navbar .nav-link {
+             padding: 0.55rem 0.85rem;
+         }
+
+         .comfortable-navbar .nav-link:hover,
+         .comfortable-navbar .nav-link.active {
+             color: #fff;
+             background: rgba(255, 255, 255, 0.12);
+             border-radius: 8px;
+         }
+
+         .search-form {
+             min-width: 260px;
+         }
+
+         .carousel-nav-btn {
+             width: 38px;
+             height: 38px;
+             display: inline-flex;
+             align-items: center;
+             justify-content: center;
+             border: 1px solid #dee2e6;
+             border-radius: 50%;
+             background: #fff;
+             color: #212529;
+         }
+
+         .carousel-nav-btn:hover,
+         .carousel-nav-btn:focus-visible {
+             background: #212529;
+             color: #fff;
+             border-color: #212529;
+         }
+
+         .carousel-nav-btn svg {
+             width: 18px;
+             height: 18px;
+         }
+
+         @media (max-width: 991.98px) {
+             .search-form {
+                 width: 100%;
+                 min-width: 0;
+                 margin-top: 0.75rem;
+             }
+         }
+     </style>
+</head>
+<body>
+<div class="container">
+    <div class="row m-1">
+         <nav class="navbar navbar-expand-lg navbar-dark bg-dark comfortable-navbar px-3" aria-label="Main navigation">
+             <div class="container-fluid px-2">
+                 <a class="navbar-brand" href="#">Angkor Travel</a>
+                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                     data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                     aria-expanded="false" aria-label="Toggle navigation">
+                     <span class="navbar-toggler-icon"></span>
+                 </button>
+
+                 <div class="collapse navbar-collapse" id="mainNavbar">
+                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                         <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+                         <li class="nav-item"><a class="nav-link" href="#">Destinations</a></li>
+                         <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                     </ul>
+                     <form class="d-flex search-form" role="search">
+                         <input class="form-control me-2" type="search"
+                             placeholder="Search destinations" aria-label="Search"/>
+                         <button class="btn btn-success" type="submit">Search</button>
+                     </form>
+                 </div>
+             </div>
+         </nav>
+    </div>
+
+    <div class="row">
+        <img src="../images/angkor.jpg" class="img-fluid" alt="Angkor temple"/>
+    </div>
+    <div class="row">
+        <div class="col-3">
+            <ul class="list-group">
+  <li class="list-group-item">An item</li>
+  <li class="list-group-item">A second item</li>
+  <li class="list-group-item">A third item</li>
+  <li class="list-group-item">A fourth item</li>
+  <li class="list-group-item">And a fifth one</li>
+  <li class="list-group-item">An item</li>
+  <li class="list-group-item">A second item</li>
+  <li class="list-group-item">A third item</li>
+  <li class="list-group-item">A fourth item</li>
+  <li class="list-group-item">And a fifth one</li>
+  <li class="list-group-item">An item</li>
+  <li class="list-group-item">A second item</li>
+</ul>
+        </div>
+        <div class="col-9">
+            <div id="carouselStacked" class="carousel slide">
+  <div class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0">Ancient Temples</h5>
+    <div class="d-flex gap-2">
+      <button class="carousel-nav-btn" type="button" data-bs-target="#carouselStacked" data-bs-slide="prev" aria-label="Previous">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <button class="carousel-nav-btn" type="button" data-bs-target="#carouselStacked" data-bs-slide="next" aria-label="Next">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="m6 3 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <img src="../images/angkor.jpg" class="d-block w-100" alt="Angkor Wat">
+    </div>
+    <div class="carousel-item">
+      <img src="../images/images (1).jpg" class="d-block w-100" alt="images">
+    </div>
+    <div class="carousel-item">
+      <img src="../images/images.jpg" class="d-block w-100" alt="images">
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+</div>
+
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
