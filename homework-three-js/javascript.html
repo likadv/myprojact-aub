@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VISA World</title>
+  </head>
+  <body>
+    <h1>VISA World</h1>
+
+    <p>Available balance: $<span id="balanceDisplay">10000</span></p>
+
+    <label for="amount">VISA World amount:</label>
+    <input id="amount" type="number" min="1" max="10000" step="1" />
+    <button type="button" onclick="withdraw()">Withdraw</button>
+
+    <p id="result" aria-live="polite"></p>
+
+    <script src="app.js"></script>
+  </body>
+</html>
